@@ -12,3 +12,13 @@ on user ingredients.
 ## Dataset
 Open Recipe Archive
 https://github.com/AdamBouhmad/open-recipe-archive
+
+## Repository Structure
+
+- `notebooks/` — Data preprocessing, retrieval,
+  model integration and evaluation notebooks.
+- `data/` — Cleaned recipes, ingredient synonym
+  map and data change log.
+- `evaluation/` — Test queries and results.
+- `docs/charts/` — Dataset and evaluation visuals.
+
