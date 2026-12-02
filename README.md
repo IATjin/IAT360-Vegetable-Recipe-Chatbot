@@ -1,0 +1,14 @@
+# Vegetable Recipe Chatbot
+
+IAT 360 — Final NLP Project
+Group 15
+
+## Project Overview
+A vegetable recipe chatbot using Meta Llama 3.2
+3B Instruct and Retrieval-Augmented Generation
+(RAG) to provide recipe recommendations based
+on user ingredients.
+
+## Dataset
+Open Recipe Archive
+https://github.com/AdamBouhmad/open-recipe-archive
