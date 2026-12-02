@@ -1,0 +1,35 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+token.txt
+
+# Virtual environments
+venv/
+.venv/
+
+# Downloaded models and caches
+.cache/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Raw downloaded dataset
+open-recipe-archive/
+
+# Mac system files
+.DS_Store
+
+# Temporary files and logs
+*.tmp
+*.log
